@@ -1,0 +1,44 @@
+/* Enterprise dark theme for Gradio */
+.gradio-container {
+    background-color: #0e1626;
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+.gr-button-primary {
+    background-color: #1f6e43 !important;
+    border: none !important;
+}
+.gr-button-primary:hover {
+    background-color: #288b56 !important;
+}
+.kpi-card {
+    background: #1c2538;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+.kpi-value {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #4CAF50;
+}
+.kpi-label {
+    font-size: 0.9em;
+    color: #a0a0a0;
+}
+.alert-banner {
+    background-color: #c62828;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    margin: 5px 0;
+}
+.tab-nav button {
+    color: #ffffff !important;
+    background-color: #1c2538 !important;
+    border-color: #344566 !important;
+}
+.tab-nav button.selected {
+    background-color: #2a3b5c !important;
+}
